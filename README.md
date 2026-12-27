@@ -83,8 +83,8 @@ We are **SomSkillTech** — an **ISO 9001:2015 certified** custom software devel
 ### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SomSkillTech-Code&show_icons=true&bg_color=3A0F34&title_color=EAAA00&text_color=DDE3E8&icon_color=EAAA00&border_color=DDE3E8&hide_border=false" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SomSkillTech-Code&layout=compact&bg_color=3A0F34&title_color=EAAA00&text_color=DDE3E8&border_color=DDE3E8&hide_border=false" alt="Top Languages" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SomSkillTech-Code&theme=midnight_purple" alt="GitHub Profile Summary" />
+  <img height="175" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=SomSkillTech-Code&theme=midnight_purple" alt="GitHub Stats" />
 </p>
 
 <p align="center">
